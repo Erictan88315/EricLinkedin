@@ -8,7 +8,7 @@ Eric 的领英外贸 B2B 运营 Skill，覆盖主页、内容、互动、全网�
 npx skills add https://github.com/Erictan88315/EricLinkedin --skill eric-linkedin -a codex -g
 ```
 
-私有仓库需要 GitHub 访问权限。也可以用已授权的账号克隆本仓库，在仓库根目录运行 `npx skills add . --skill eric-linkedin -a codex -g`。
+也可以克隆本仓库，在仓库根目录运行 `npx skills add . --skill eric-linkedin -a codex -g`。
 
 在 Codex 用 `$eric-linkedin` 调用，界面显示名为 **EricLinkedin**。
 
