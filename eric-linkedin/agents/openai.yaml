@@ -1,0 +1,4 @@
+interface:
+  display_name: "EricLinkedin"
+  short_description: "领英主页、内容创作、评论互动、外贸客户开发与业务线索复盘"
+  default_prompt: "用 $eric-linkedin 为我的外贸业务写一条领英内容或客户私信。"
