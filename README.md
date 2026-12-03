@@ -1,6 +1,6 @@
 # EricLinkedin
 
-Eric 的领英外贸 B2B 运营 Skill，覆盖主页、内容、互动、客户开发、私信跟进和询盘复盘。可直接处理截图、原文和公开资料。可独立产出草稿，也能与已安装的技能配合。
+Eric 的领英外贸 B2B 运营 Skill，覆盖主页、内容、互动、全网找精准客户、私信跟进和询盘复盘。可直接处理截图、原文和公开资料。内置 `prospecting` 找候选、`account-research` 核实工厂和岗位、匹配领英链接、交付名单的流程，单独安装本技能也能运行。
 
 ## 安装到 Codex
 
@@ -15,6 +15,7 @@ npx skills add https://github.com/Erictan88315/EricLinkedin --skill eric-linkedi
 ## 用法
 
 - 用 `$eric-linkedin` 把这段自动铺纸过程写成英文领英帖，主要讲光伏玻璃为什么需要隔纸。
+- 用 `$eric-linkedin` 全网搜 20 家土耳其可能用玻璃隔纸的工厂，给我公司和采购或包装负责人的领英地址，标出现用隔离材料的证据。
 - 用 `$eric-linkedin` 查这家玻璃厂的工艺和近期动态，起草第一条私信。
 - 用 `$eric-linkedin` 根据这周互动截图和线索表，给出下周选题和跟进顺序。
 
